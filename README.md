@@ -5,7 +5,7 @@ A simple **console-based task scheduling application** built in Java, demonstrat
 ## Features
 - Add tasks dynamically
 - View all tasks
-- Mark tasks as completed ✔️
+- Mark tasks as completed
 - Remove tasks
 - Error handling for invalid inputs
 
