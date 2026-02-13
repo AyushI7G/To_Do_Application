@@ -1,4 +1,4 @@
-# To-Do Application ✅
+# To Do Application ✅
 
 A simple **console-based task scheduling application** built in Java, demonstrating **OOP concepts** (Encapsulation, Abstraction, Polymorphism) and **Exception Handling**.
 
