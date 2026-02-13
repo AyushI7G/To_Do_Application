@@ -2,18 +2,18 @@
 
 A simple **console-based task scheduling application** built in Java, demonstrating **OOP concepts** (Encapsulation, Abstraction, Polymorphism) and **Exception Handling**.
 
-## ✨ Features
+## Features
 - Add tasks dynamically
 - View all tasks
 - Mark tasks as completed ✔️
 - Remove tasks
 - Error handling for invalid inputs
 
-## 🧰 Tech Stack
+## Tech Stack
 - **Language:** Java
 - **Concepts Used:** Encapsulation, Abstraction, Polymorphism, Exception Handling, ArrayList
 
-## 🏃‍♀️‍➡️ How to Run
+## How to Run
 1. Compile the program:
    ```bash
    javac TaskScheduling.java
@@ -23,7 +23,7 @@ A simple **console-based task scheduling application** built in Java, demonstrat
    java TaskScheduling
    ```
 
-## 🧬 Example Run
+## Example Run
 ```
 Task Scheduling ^_^
 
@@ -41,5 +41,5 @@ Your Schedule:
 1. [ ] Complete GSSoC Application
 ```
 
-## 📝 License
+## License
 MIT — see [LICENSE](./LICENSE) for details.
